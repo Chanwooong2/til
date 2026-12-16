@@ -1,3 +1,4 @@
 *.war
 init.sql
+initdb/
 .env
